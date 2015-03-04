@@ -10,9 +10,9 @@ The `lib` element defines a [library](https://turran.github.io/ender/docs/group_
 * [function](#function)
 
 *Attributes:*
-* name
-* version
-* case
+* __name__: The name of the library, so for a libenesim.so, use just `enesim`
+* __version__: The version of the library, for a libenesim-1.so, use `1`
+* __case__: What case was the library using. Possible values are: `underscore` for symbols like `foo_bar_get`, `camelcase` for symbols like `fooBarGet`, and `pascal` for symbols like `FooBarGet`
 
 ```xml
 <?xml version="1.0" standalone="yes"?>
