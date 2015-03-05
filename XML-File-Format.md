@@ -1,13 +1,22 @@
-## Elements
-### lib
-The `lib` element defines a [library](https://turran.github.io/ender/docs/group__Ender__Lib__Group.html). That is, the C library you want to describe.
+# Elements
+
+* Structure elements: [\<lib\>](#lib)
+* Object description elements: [\<struct\>](#struct), [\<object\>](#object), [\<def\>](#def)
+* Function elements: [\<function\>](#function), [\<method\>](#method), [\<ctor\>](#ctor), [\<dtor\>](#dtor)
+* Attributes and properties elements: [\<prop\>](#prop), [\<field\>](#field)
+* Misc: [\<constant\>](#constant)
+
+## Structure elements
+### \<lib\>
+The `lib` element defines an [Ender Library](https://turran.github.io/ender/docs/group__Ender__Lib__Group.html). That is, the C library you want to describe.
 
 *Content:*
-* [struct](#struct)
-* [object](#object)
-* [constant](#constant)
-* [def](#def)
-* [function](#function)
+* [\<struct\>](#struct)
+* [\<object\>](#object)
+* [\<constant\>](#constant)
+* [\<def\>](#def)
+* [\<function\>](#function)
+* [\<method\>](#method)
 
 *Attributes:*
 * __name__: The name of the library, so for a libenesim.so, use just `enesim`
@@ -20,6 +29,105 @@ The `lib` element defines a [library](https://turran.github.io/ender/docs/group_
 <lib name="foo" version="0" case="underscore">
 ```
 The above XML will use the library libenesim-0.so.
+
+## Object description elements
+
+### \<object\>
+The `object` element defines an [Ender Object](https://turran.github.io/ender/docs/group__Ender__Object__Group.html). 
+
+### \<struct\>
+The `struct` element defines an [Ender Struct](https://turran.github.io/ender/docs/group__Ender__Struct__Group.html). 
+
+*Content:*
+* [\<field\>](#field)
+
+*Attributes:*
+
+*Example:*
+
+
+### \<def\>
+The `struct` element defines an [Ender Def](https://turran.github.io/ender/docs/group__Ender__Def__Group.html). 
+
+*Content:*
+
+*Attributes:*
+
+*Example:*
+
+## Function elements
+
+### \<method\>
+The `method` element defines an [Ender Function](https://turran.github.io/ender/docs/group__Ender__Function__Group.html) that is of part a particular [struct](#struct), [object](#object) or [def](#def)
+
+*Content:*
+* [return](#return)
+* [arg](#arg)
+
+*Attributes:*
+*Example:*
+
+### \<function\>
+The `function` element defines an [Ender Function](https://turran.github.io/ender/docs/group__Ender__Function__Group.html).
+
+*Content:*
+* [\<return\>](#return)
+* [\<arg\>](#arg)
+
+*Attributes:*
+
+*Example:*
+
+### \<ctor\>
+*Content:*
+
+*Attributes:*
+
+*Example:*
+### \<dtor\>
+*Content:*
+
+*Attributes:*
+
+*Example:*
+### \<ref\>
+*Content:*
+
+*Attributes:*
+
+*Example:*
+### \<unref\>
+*Content:*
+
+*Attributes:*
+
+*Example:*
+
+
+## Attributes and properties elements
+### \<prop\>
+*Content:*
+
+*Attributes:*
+
+*Example:*
+
+### \<field\>
+*Content:*
+
+*Attributes:*
+
+*Example:*
+
+
+### \<constant\>
+*Content:*
+
+*Attributes:*
+
+*Example:*
+
+
 
 ```xml
 <?xml version="1.0" standalone="yes"?>
@@ -36,15 +144,3 @@ The above XML will use the library libenesim-0.so.
   </struct>
 </lib>
 ```
-
-### object
-### struct
-### method
-### function
-### ctor
-### dtor
-### ref
-### unref
-### prop
-### constant
-### def
