@@ -10,13 +10,7 @@
 ### \<lib\>
 The `lib` element defines an [Ender Library](https://turran.github.io/ender/docs/group__Ender__Lib__Group.html). That is, the C library you want to describe.
 
-*Content:*
-* [\<struct\>](#struct)
-* [\<object\>](#object)
-* [\<constant\>](#constant)
-* [\<def\>](#def)
-* [\<function\>](#function)
-* [\<method\>](#method)
+*Content:* [\<struct\>](#struct), [\<object\>](#object), [\<constant\>](#constant), [\<def\>](#def), [\<function\>](#function), [\<method\>](#method)
 
 *Attributes:*
 * __name__: The name of the library, so for a libenesim.so, use just `enesim`
@@ -38,8 +32,7 @@ The `object` element defines an [Ender Object](https://turran.github.io/ender/do
 ### \<struct\>
 The `struct` element defines an [Ender Struct](https://turran.github.io/ender/docs/group__Ender__Struct__Group.html). 
 
-*Content:*
-* [\<field\>](#field)
+*Content:* [\<field\>](#field)
 
 *Attributes:*
 
@@ -60,9 +53,7 @@ The `struct` element defines an [Ender Def](https://turran.github.io/ender/docs/
 ### \<method\>
 The `method` element defines an [Ender Function](https://turran.github.io/ender/docs/group__Ender__Function__Group.html) that is of part a particular [struct](#struct), [object](#object) or [def](#def)
 
-*Content:*
-* [return](#return)
-* [arg](#arg)
+*Content:* [return](#return), [arg](#arg)
 
 *Attributes:*
 *Example:*
