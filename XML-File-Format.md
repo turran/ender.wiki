@@ -56,7 +56,7 @@ The `struct` element defines an [Ender Def](https://turran.github.io/ender/docs/
 ## Function elements
 
 ### \<method\>
-The `method` element defines an [Ender Function](https://turran.github.io/ender/docs/group__Ender__Function__Group.html) that is part of a particular [struct](#struct), [object](#object) or [def](#def)
+The `method` element defines an [Ender Function](https://turran.github.io/ender/docs/group__Ender__Function__Group.html) that works for a particular instance of a [struct](#struct), [object](#object) or [def](#def)
 
 *Content:* [return](#return), [arg](#arg)
 
@@ -66,9 +66,7 @@ The `method` element defines an [Ender Function](https://turran.github.io/ender/
 ### \<function\>
 The `function` element defines an [Ender Function](https://turran.github.io/ender/docs/group__Ender__Function__Group.html).
 
-*Content:*
-* [\<return\>](#return)
-* [\<arg\>](#arg)
+*Content:* [\<return\>](#return), [\<arg\>](#arg)
 
 *Attributes:*
 
