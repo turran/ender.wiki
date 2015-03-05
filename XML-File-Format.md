@@ -2,7 +2,7 @@
 
 * Structure elements: [\<lib\>](#lib)
 * Object description elements: [\<struct\>](#struct), [\<object\>](#object), [\<def\>](#def)
-* Function elements: [\<function\>](#function), [\<method\>](#method), [\<ctor\>](#ctor), [\<dtor\>](#dtor)
+* Function elements: [\<function\>](#function), [\<method\>](#method), [\<ctor\>](#ctor), [\<dtor\>](#dtor), [\<ref\>](#ref), [\<unref\>](#unref)
 * Attributes and properties elements: [\<prop\>](#prop), [\<field\>](#field)
 * Misc: [\<constant\>](#constant)
 
@@ -20,19 +20,24 @@ The `lib` element defines an [Ender Library](https://turran.github.io/ender/docs
 *Example:*
 ```xml
 <?xml version="1.0" standalone="yes"?>
-<lib name="foo" version="0" case="underscore">
+<lib name="foo" version="0" case="underscore"/>
 ```
 The above XML will use the library libenesim-0.so.
 
 ## Object description elements
 
 ### \<object\>
-The `object` element defines an [Ender Object](https://turran.github.io/ender/docs/group__Ender__Object__Group.html). 
+The `object` element defines an [Ender Object](https://turran.github.io/ender/docs/group__Ender__Object__Group.html).
 
+*Content:* [\<prop\>](#prop), [\<function\>](#function), [\<method\>](#method), [\<ctor\>](#ctor), [\<dtor\>](#dtor), [\<ref\>](#ref), [\<unref\>](#unref)
+
+*Attributes:*
+
+*Example:*
 ### \<struct\>
 The `struct` element defines an [Ender Struct](https://turran.github.io/ender/docs/group__Ender__Struct__Group.html). 
 
-*Content:* [\<field\>](#field)
+*Content:* [\<field\>](#field), [\<function\>](#function), [\<method\>](#method)
 
 *Attributes:*
 
