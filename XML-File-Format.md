@@ -1,10 +1,10 @@
 # Elements
 
-* Structure elements: [\<lib\>](#lib)
-* Object description elements: [\<struct\>](#struct), [\<object\>](#object), [\<def\>](#def)
-* Function elements: [\<function\>](#function), [\<method\>](#method), [\<ctor\>](#ctor), [\<dtor\>](#dtor), [\<ref\>](#ref), [\<unref\>](#unref)
-* Attributes and properties elements: [\<prop\>](#prop), [\<field\>](#field)
-* Misc: [\<constant\>](#constant)
+* [Structure elements](#structure-elements): [\<lib\>](#lib)
+* [Object description elements](#object-description-elements): [\<struct\>](#struct), [\<object\>](#object), [\<def\>](#def)
+* [Function elements](#function-elements): [\<function\>](#function), [\<method\>](#method), [\<ctor\>](#ctor), [\<dtor\>](#dtor), [\<ref\>](#ref), [\<unref\>](#unref)
+* [Attributes and properties elements](#attribute-and-properties-elements): [\<prop\>](#prop), [\<field\>](#field)
+* [Misc elements](#misc-elements): [\<constant\>](#constant)
 
 ## Structure elements
 ### \<lib\>
